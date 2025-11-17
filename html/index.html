@@ -8,6 +8,55 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>hello world</h1>
+    <div class="motherContainer">
+        <div class="imgContainer">
+            <img src="../images/halie-west-25xggax4bSA-unsplash.jpg">
+        </div>
+        <div class="textContainer">
+            <div class="topHero">This is not a real online service! You know you need something like this in your life to help you realise your deepest dreams. Sign up <i>now</i> to get started.</div>
+            <div class="bottomHero">You <i>know</i> you want to.</div>
+            <div class="signUpContainer">
+                <h3>Let's do this!</h3>
+                <form>
+                    <div class="fieldContainer">
+                        <div>
+                            <label for="fname">FIRST NAME</label><br>
+                            <input type="text" id="fname" name="fname">
+                        </div>
+                        <div>
+                            <label for="lname">LAST NAME</label><br>
+                            <input type="text" id="lname" name="lname">
+                        </div>
+                    </div>
+                    <div class="fieldContainer">   
+                        <div> 
+                            <label for="lname">EMAIL</label><br>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        <div>
+                            <label for="lname">PHONE NUMBER</label><br>
+                            <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}">
+                        </div>
+                    </div>
+                    <div class="fieldContainer">
+                        <div>
+                            <label for="lname">PASSWORD</label><br>
+                            <input type="password" id="pwd" name="pwd" placeholder=" " pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*_=+-]).{8,12}$" title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 characters" required>
+                        </div>
+                        <div>
+                            <label for="lname">CONFIRM PASSWORD</label><br>
+                            <input type="password" id="confirmPwd" name="confirmPwd">
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div>
+                <button class="createBtn">Create Account</button>
+            </div>
+            <div class="anchorContainer">
+                <p>Already have an account? <a href="">Log in</a></p>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

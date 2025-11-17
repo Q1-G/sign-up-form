@@ -1,0 +1,89 @@
+body {
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-bottom: 0px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.motherContainer {
+    display:flex;
+}
+
+.imgContainer{
+    width: 70%;
+}
+
+.imgContainer img {
+    height: 100vh;
+    width: 100%;
+}
+
+.textContainer {
+    font-size: large;
+}
+
+.topHero {
+    margin-top: 90px;
+    margin-right: 320px;
+    margin-left: 40px;
+    font-weight: bold;
+
+}
+
+.bottomHero {
+    margin-top: 20px;
+    margin-right: 320px;
+    margin-left: 40px;
+    font-weight: bold;
+}
+
+.signUpContainer {
+    padding-left: 40px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.fieldContainer {
+    display: flex;
+    gap: 150px;
+    margin-bottom:20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    font-weight:lighter;
+}
+
+input {
+    border: 2px solid #E5E7EB; 
+}
+
+input:not(:placeholder-shown):invalid {
+    border: 2px solid red; 
+}
+
+input:focus {
+    border: 2px solid blue; 
+}
+
+.createBtn {
+    margin-left: 40px;
+    margin-top: 40px;
+    background-color:  #596D48;
+    padding: 10px 20px 10px 20px;
+    border-radius: 5px;
+    color:white;
+    border-style:none;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.anchorContainer {
+    margin-top: 30px;
+    margin-left: 40px;
+    font-weight: bold;
+}
+
+a {
+    color: rgb(99, 98, 98);
+    text-decoration: none;
+}
